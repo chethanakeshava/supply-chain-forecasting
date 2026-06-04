@@ -232,7 +232,7 @@ streamlit run streamlit_app.py
 ## Author
  
 **Chethana Keshava Shettigar**
-- LinkedIn: [linkedin.com/in/yourprofile](https://www.linkedin.com/in/chethana-keshava-48355b29b/)
-- GitHub: [github.com/yourusername](https://github.com/chethanakeshava)
+- LinkedIn: [linkedin.com/in/chethanakeshava](https://www.linkedin.com/in/chethana-keshava-48355b29b/)
+- GitHub: [github.com/chethanakeshava](https://github.com/chethanakeshava)
 - Email: chethanakeshava14@gmail.com
 ---
